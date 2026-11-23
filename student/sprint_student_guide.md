@@ -53,7 +53,7 @@ knowing which models you would *not* use and why.
 ### Mon 11/30 — Individual scenario quiz + group work (in class)
 - The quiz is **closed book and closed notes**. Your group's model outputs appear inside the
   quiz: each question shows the output it uses above the question text
-- You have **60 minutes** to analyze the data and complete the individual scenario quiz
+- You have **60 minutes** to read your group's outputs and complete the individual scenario quiz
 - The Canvas quiz closes automatically at the 60-minute mark — no extensions
 - When the quiz closes, your group's full output packet is posted on Canvas. The remaining
   class time is group work: refine your analysis, prepare your presentation outline, and align
@@ -64,7 +64,8 @@ knowing which models you would *not* use and why.
 - Each group presents for 10–15 minutes
 - No formal Q&A; the instructor and other students can ask questions freely
 - Presentation order is randomized and announced on the day
-- You can use any format: slides, whiteboard, verbal — whatever works for your group
+- Present from slides: each group uploads its slides as one PDF to Canvas by Sun 12/6 at 23:59 ET
+  (see Group Presentation below)
 
 ### Mon 12/14 — Group write-up due (online)
 - A 2-page written summary of your group's analysis and recommendation
@@ -174,8 +175,14 @@ answer from four plausible options.
 
 **Practical details:**
 
-- 10–15 minutes per group; nothing after 15:00 is scored
-- No strict structure — use whatever format communicates your analysis best
+- **Slides are required.** Each group uploads its slides as one PDF to the Canvas assignment
+  "Sprint Presentation Slides" by Sun 12/6 at 23:59 ET, whichever day the group presents, and
+  presents from the slides it uploaded. The instructor uses the uploaded slides as the record of
+  the talk: a point shown on a slide within the 15 minutes counts as presented. The slides earn no
+  points of their own.
+- 10–15 minutes per group, with a hard stop at 15 minutes: the instructor stops the presentation
+  at 15:00, and anything after that is not scored. A point the group did not reach can still be
+  scored in the write-up, because each criterion takes the higher of the two scores.
 - Where the briefing gives no information, you may state an assumption and use it, labeled as an
   assumption. Every number behind your recommendation comes from the briefing or your group's packet.
 - For the follow-up, state which result would change your recommendation and how. A result for an
